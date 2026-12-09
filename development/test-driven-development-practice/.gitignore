@@ -1,0 +1,5 @@
+.github/
+.vscode/
+
+# MacOS Cache
+.DS_Store
