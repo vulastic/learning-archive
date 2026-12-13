@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Tiny5&display=swap');
+@font-face {
+    font-family: 'PFStardust';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/PFStardust.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --color-black: #000000;
+    --color-white: #FFFFFF;
+    --color-bg: #eeeeee;
+    --color-primary: #55B2D4;
+    --color-primary-dark: #0F465E;
+    --color-grey-light: #a0a0a0;
+    --color-grey-dark: #919191;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12px;
+}
+
+hr {
+    margin-bottom: 6px
+}
+
+.contents__title {
+    margin-bottom: 6px;
+}
+
+.contents__title .title {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.contents__title .subtitle {
+    margin-left: 6px;
+    font-family: 'PFStardust', sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    color: var(--color-black);
+}

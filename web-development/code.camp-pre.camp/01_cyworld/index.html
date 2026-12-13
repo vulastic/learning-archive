@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>vulastic의 미니홈피 :: 사이좋은 사람들, 싸이월드</title>
+    <link href="./styles/style.css" rel="stylesheet">
+    <link href="./styles/common.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=call,face,mail,star&display=block" rel="stylesheet"/>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div id="outerbox">
+        <div id="frame">
+            <div id="wrapper">
+                <div id="wrapper__left__header">
+                    <span>TODAY</span>
+                    <span class="number_display">0</span>
+                    <span>|</span>
+                    <span>TOTAL</span>
+                    <span class="number_display">12345</span>
+                </div>
+                <div id="wrapper__left__body">
+                    <div id="left__photo"></div>
+                    <div id="left__profile">
+                        <p>
+                            <span class="material-symbols-outlined">face</span>
+                            <span>이름</span>
+                        </p>
+                        <p>
+                            <span class="material-symbols-outlined">call</span>
+                            <span>Phone</span>
+                        </p>
+                        <p>
+                            <span class="material-symbols-outlined">mail</span>
+                            <span>E-mail</span>
+                        </p>
+                        <p>
+                            <span class="material-symbols-outlined">star</span>
+                            <span>인스타그램</span>
+                        </p>
+                    </div>
+                    <div id="left__footer">
+                        <p>오늘의 기분</p>
+                        <select>
+                            <option value="happy">기쁨 😊</option>
+                            <option value="sad">슬픔 😭</option>
+                            <option value="mad">화남 😠</option>
+                            <option value="think">생각중 🤔</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="wrapper__right__header">
+                    <span class="title">사이좋은 사람들, 싸이월드</span>
+                    <span class="privacy">사생활보호설정</span>
+                    <span class="privacy_arrow">▶</span>
+                </div>
+                <div id="wrapper__right__body">
+                    <iframe id="innerframe"
+                            src="./home.html" 
+                            title="미니홈피 콘텐츠">
+                    </iframe>
+                </div>
+                <nav id="wrapper__navigation">
+                    <div class="navigation__item navigation__selected"
+                        data-page="./home.html">
+                        홈
+                    </div>
+                    <div class="navigation__item"
+                        data-page="./jukebox.html">
+                        주크박스
+                    </div>
+                    <div class="navigation__item"
+                        data-page="./game.html">
+                        게임
+                </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
